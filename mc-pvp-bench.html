@@ -48,7 +48,7 @@
           <h1>MC PvP Bench</h1>
           <p>I make LLMs fight each other in Minecraft and calculate their Elo.</p>
           <p>The game runs 20× slower, but models respond in real time, so speed matters.</p>
-          <p class="bench-meta">Last updated <time datetime="2026-11-23">November 23, 2026</time>.</p>
+          <p class="bench-meta">Last updated <time datetime="2026-12-07">December 7, 2026</time>.</p>
         </header>
 
         <section class="bench-section" aria-labelledby="pareto-heading">
@@ -91,7 +91,7 @@
             <label class="bench-search" for="bench-search"><span class="bench-sr-only">Search models or providers</span><input type="search" id="bench-search" placeholder="Search models or providers…" autocomplete="off" spellcheck="false" /></label>
             <label class="bench-check"><input id="bench-frontier-only" type="checkbox" /> Frontier only</label>
             <button type="button" id="bench-reset" class="bench-text-button">Reset</button>
-            <span class="bench-filter-count" id="bench-filter-count" role="status">37 models</span>
+            <span class="bench-filter-count" id="bench-filter-count" role="status">38 models</span>
           </div>
           <p class="bench-mobile-hint">More columns →</p>
           <div class="bench-table-wrap" tabindex="0" role="region" aria-label="Model leaderboard, horizontally scrollable on small screens">
@@ -112,7 +112,7 @@
                 <tr data-model="sol62">
                   <td class="bench-rank">1</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="sol62" aria-pressed="false">GPT-6.2 Sol</button><span class="bench-provider">OpenAI <span class="bench-frontier-badge">Frontier</span></span></th>
-                  <td class="bench-elo">1,483<span class="bench-interval">1,373–1,599</span></td>
+                  <td class="bench-elo">1,478<span class="bench-interval">1,369–1,592</span></td>
                   <td>$0.017</td>
                   <td>2.91s</td>
                   <td>122</td>
@@ -121,7 +121,7 @@
                 <tr data-model="astra">
                   <td class="bench-rank">2</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="astra" aria-pressed="false">GPT-6 Astra</button><span class="bench-provider">OpenAI </span></th>
-                  <td class="bench-elo">1,440<span class="bench-interval">1,327–1,558</span></td>
+                  <td class="bench-elo">1,435<span class="bench-interval">1,324–1,551</span></td>
                   <td>$0.143</td>
                   <td>5.13s</td>
                   <td>121</td>
@@ -130,7 +130,7 @@
                 <tr data-model="astra62">
                   <td class="bench-rank">3</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="astra62" aria-pressed="false">GPT-6.2 Astra</button><span class="bench-provider">OpenAI </span></th>
-                  <td class="bench-elo">1,437<span class="bench-interval">1,326–1,553</span></td>
+                  <td class="bench-elo">1,432<span class="bench-interval">1,323–1,545</span></td>
                   <td>$0.032</td>
                   <td>3.19s</td>
                   <td>115</td>
@@ -139,7 +139,7 @@
                 <tr data-model="opus55">
                   <td class="bench-rank">4</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="opus55" aria-pressed="false">Claude Opus 5.5</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">1,356<span class="bench-interval">1,238–1,479</span></td>
+                  <td class="bench-elo">1,352<span class="bench-interval">1,235–1,474</span></td>
                   <td>$0.151</td>
                   <td>6.42s</td>
                   <td>78</td>
@@ -148,25 +148,25 @@
                 <tr data-model="terra61">
                   <td class="bench-rank">5</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="terra61" aria-pressed="false">GPT-6.1 Terra</button><span class="bench-provider">OpenAI <span class="bench-frontier-badge">Frontier</span></span></th>
-                  <td class="bench-elo">1,338<span class="bench-interval">1,230–1,451</span></td>
+                  <td class="bench-elo">1,330<span class="bench-interval">1,224–1,440</span></td>
                   <td>$0.012</td>
                   <td>3.81s</td>
-                  <td>114</td>
-                  <td class="bench-record"><span aria-label="51 wins, 43 losses, 20 draws">51 / 43 / 20</span></td>
+                  <td>116</td>
+                  <td class="bench-record"><span aria-label="52 wins, 44 losses, 20 draws">52 / 44 / 20</span></td>
                 </tr>
                 <tr data-model="sol61">
                   <td class="bench-rank">6</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="sol61" aria-pressed="false">GPT-6.1 Sol</button><span class="bench-provider">OpenAI </span></th>
-                  <td class="bench-elo">1,294<span class="bench-interval">1,201–1,392</span></td>
+                  <td class="bench-elo">1,291<span class="bench-interval">1,200–1,387</span></td>
                   <td>$0.017</td>
-                  <td>4.15s</td>
-                  <td>200</td>
-                  <td class="bench-record"><span aria-label="105 wins, 82 losses, 13 draws">105 / 82 / 13</span></td>
+                  <td>4.14s</td>
+                  <td>202</td>
+                  <td class="bench-record"><span aria-label="107 wins, 82 losses, 13 draws">107 / 82 / 13</span></td>
                 </tr>
                 <tr data-model="argon">
                   <td class="bench-rank">7</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="argon" aria-pressed="false">Gemini 4 Argon</button><span class="bench-provider">Google </span></th>
-                  <td class="bench-elo">1,262<span class="bench-interval">1,123–1,402</span></td>
+                  <td class="bench-elo">1,257<span class="bench-interval">1,120–1,396</span></td>
                   <td>$0.059</td>
                   <td>8.34s</td>
                   <td>42</td>
@@ -175,16 +175,16 @@
                 <tr data-model="gemini">
                   <td class="bench-rank">8</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="gemini" aria-pressed="false">Gemini 3.8 Flash</button><span class="bench-provider">Google </span></th>
-                  <td class="bench-elo">1,206<span class="bench-interval">1,101–1,317</span></td>
-                  <td>$0.069</td>
-                  <td>5.48s</td>
-                  <td>98</td>
-                  <td class="bench-record"><span aria-label="68 wins, 23 losses, 7 draws">68 / 23 / 7</span></td>
+                  <td class="bench-elo">1,198<span class="bench-interval">1,096–1,305</span></td>
+                  <td>$0.072</td>
+                  <td>5.53s</td>
+                  <td>102</td>
+                  <td class="bench-record"><span aria-label="70 wins, 24 losses, 8 draws">70 / 24 / 8</span></td>
                 </tr>
                 <tr data-model="fable">
                   <td class="bench-rank">9</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="fable" aria-pressed="false">Claude Fable 5.1</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">1,154<span class="bench-interval">1,016–1,296</span></td>
+                  <td class="bench-elo">1,150<span class="bench-interval">1,012–1,291</span></td>
                   <td>$0.208</td>
                   <td>7.47s</td>
                   <td>50</td>
@@ -193,151 +193,160 @@
                 <tr data-model="ember">
                   <td class="bench-rank">10</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="ember" aria-pressed="false">Muse Ember</button><span class="bench-provider">Meta <span class="bench-frontier-badge">Frontier</span></span></th>
-                  <td class="bench-elo">1,106<span class="bench-interval">960–1,255</span></td>
+                  <td class="bench-elo">1,094<span class="bench-interval">959–1,232</span></td>
                   <td>$0.0028</td>
-                  <td>3.50s</td>
-                  <td>31</td>
-                  <td class="bench-record"><span aria-label="14 wins, 16 losses, 1 draws">14 / 16 / 1</span></td>
+                  <td>3.38s</td>
+                  <td>35</td>
+                  <td class="bench-record"><span aria-label="16 wins, 18 losses, 1 draws">16 / 18 / 1</span></td>
+                </tr>
+                <tr data-model="hydrogen">
+                  <td class="bench-rank">11</td>
+                  <th scope="row"><button class="bench-model-button" type="button" data-select="hydrogen" aria-pressed="false">Gemini 4 Hydrogen</button><span class="bench-provider">Google </span></th>
+                  <td class="bench-elo">1,078<span class="bench-interval">949–1,212</span></td>
+                  <td>$0.064</td>
+                  <td>6.04s</td>
+                  <td>36</td>
+                  <td class="bench-record"><span aria-label="17 wins, 10 losses, 9 draws">17 / 10 / 9</span></td>
                 </tr>
                 <tr data-model="deepseek1017">
-                  <td class="bench-rank">11</td>
+                  <td class="bench-rank">12</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="deepseek1017" aria-pressed="false">DeepSeek-V4.1-Flash-1017</button><span class="bench-provider">DeepSeek </span></th>
-                  <td class="bench-elo">1,057<span class="bench-interval">986–1,130</span></td>
+                  <td class="bench-elo">1,055<span class="bench-interval">985–1,127</span></td>
                   <td>$0.0040</td>
-                  <td>3.83s</td>
-                  <td>155</td>
-                  <td class="bench-record"><span aria-label="90 wins, 44 losses, 21 draws">90 / 44 / 21</span></td>
+                  <td>3.84s</td>
+                  <td>159</td>
+                  <td class="bench-record"><span aria-label="92 wins, 46 losses, 21 draws">92 / 46 / 21</span></td>
+                </tr>
+                <tr data-model="minimaxm4">
+                  <td class="bench-rank">13</td>
+                  <th scope="row"><button class="bench-model-button" type="button" data-select="minimaxm4" aria-pressed="false">MiniMax M4</button><span class="bench-provider">MiniMax </span></th>
+                  <td class="bench-elo">1,045<span class="bench-interval">926–1,165</span></td>
+                  <td>$0.025</td>
+                  <td>4.40s</td>
+                  <td>40</td>
+                  <td class="bench-record"><span aria-label="18 wins, 18 losses, 4 draws">18 / 18 / 4</span></td>
                 </tr>
                 <tr data-model="fable52">
-                  <td class="bench-rank">12</td>
+                  <td class="bench-rank">14</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="fable52" aria-pressed="false">Claude Fable 5.2</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">1,036<span class="bench-interval">901–1,171</span></td>
+                  <td class="bench-elo">1,034<span class="bench-interval">899–1,169</span></td>
                   <td>$0.129</td>
                   <td>9.95s</td>
                   <td>33</td>
                   <td class="bench-record"><span aria-label="12 wins, 17 losses, 4 draws">12 / 17 / 4</span></td>
                 </tr>
-                <tr data-model="hydrogen">
-                  <td class="bench-rank">13</td>
-                  <th scope="row"><button class="bench-model-button" type="button" data-select="hydrogen" aria-pressed="false">Gemini 4 Hydrogen</button><span class="bench-provider">Google </span></th>
-                  <td class="bench-elo">1,029<span class="bench-interval">892–1,169</span></td>
-                  <td>$0.063</td>
-                  <td>6.04s</td>
-                  <td>32</td>
-                  <td class="bench-record"><span aria-label="13 wins, 10 losses, 9 draws">13 / 10 / 9</span></td>
-                </tr>
                 <tr data-model="deepseek">
-                  <td class="bench-rank">14</td>
+                  <td class="bench-rank">15</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="deepseek" aria-pressed="false">DeepSeek-V4.1-Flash</button><span class="bench-provider">DeepSeek </span></th>
                   <td class="bench-elo">1,000<span class="bench-interval">Fixed anchor</span></td>
                   <td>$0.0044</td>
-                  <td>3.80s</td>
-                  <td>247</td>
-                  <td class="bench-record"><span aria-label="122 wins, 96 losses, 29 draws">122 / 96 / 29</span></td>
+                  <td>3.81s</td>
+                  <td>259</td>
+                  <td class="bench-record"><span aria-label="126 wins, 102 losses, 31 draws">126 / 102 / 31</span></td>
+                </tr>
+                <tr data-model="carbon">
+                  <td class="bench-rank">16</td>
+                  <th scope="row"><button class="bench-model-button" type="button" data-select="carbon" aria-pressed="false">Gemini 4 Carbon</button><span class="bench-provider">Google </span></th>
+                  <td class="bench-elo">986<span class="bench-interval">851–1,119</span></td>
+                  <td>$0.041</td>
+                  <td>10.45s</td>
+                  <td>35</td>
+                  <td class="bench-record"><span aria-label="11 wins, 15 losses, 9 draws">11 / 15 / 9</span></td>
                 </tr>
                 <tr data-model="sonnet55">
-                  <td class="bench-rank">15</td>
+                  <td class="bench-rank">17</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="sonnet55" aria-pressed="false">Claude Sonnet 5.5</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">985<span class="bench-interval">839–1,131</span></td>
+                  <td class="bench-elo">982<span class="bench-interval">837–1,127</span></td>
                   <td>$0.154</td>
                   <td>4.76s</td>
                   <td>31</td>
                   <td class="bench-record"><span aria-label="14 wins, 17 losses, 0 draws">14 / 17 / 0</span></td>
                 </tr>
-                <tr data-model="carbon">
-                  <td class="bench-rank">16</td>
-                  <th scope="row"><button class="bench-model-button" type="button" data-select="carbon" aria-pressed="false">Gemini 4 Carbon</button><span class="bench-provider">Google </span></th>
-                  <td class="bench-elo">981<span class="bench-interval">842–1,120</span></td>
-                  <td>$0.040</td>
-                  <td>10.41s</td>
-                  <td>33</td>
-                  <td class="bench-record"><span aria-label="10 wins, 14 losses, 9 draws">10 / 14 / 9</span></td>
-                </tr>
-                <tr data-model="grok47">
-                  <td class="bench-rank">17</td>
-                  <th scope="row"><button class="bench-model-button" type="button" data-select="grok47" aria-pressed="false">Grok 4.7</button><span class="bench-provider">xAI </span></th>
-                  <td class="bench-elo">962<span class="bench-interval">820–1,103</span></td>
-                  <td>$0.136</td>
-                  <td>5.30s</td>
-                  <td>40</td>
-                  <td class="bench-record"><span aria-label="18 wins, 20 losses, 2 draws">18 / 20 / 2</span></td>
-                </tr>
                 <tr data-model="neon">
                   <td class="bench-rank">18</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="neon" aria-pressed="false">Gemini 4 Neon</button><span class="bench-provider">Google </span></th>
-                  <td class="bench-elo">958<span class="bench-interval">793–1,121</span></td>
+                  <td class="bench-elo">967<span class="bench-interval">801–1,130</span></td>
                   <td>$0.056</td>
                   <td>15.27s</td>
                   <td>22</td>
                   <td class="bench-record"><span aria-label="8 wins, 10 losses, 4 draws">8 / 10 / 4</span></td>
                 </tr>
-                <tr data-model="fable5">
+                <tr data-model="grok47">
                   <td class="bench-rank">19</td>
+                  <th scope="row"><button class="bench-model-button" type="button" data-select="grok47" aria-pressed="false">Grok 4.7</button><span class="bench-provider">xAI </span></th>
+                  <td class="bench-elo">958<span class="bench-interval">817–1,099</span></td>
+                  <td>$0.136</td>
+                  <td>5.30s</td>
+                  <td>40</td>
+                  <td class="bench-record"><span aria-label="18 wins, 20 losses, 2 draws">18 / 20 / 2</span></td>
+                </tr>
+                <tr data-model="fable5">
+                  <td class="bench-rank">20</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="fable5" aria-pressed="false">Claude Fable 5</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">912<span class="bench-interval">773–1,050</span></td>
+                  <td class="bench-elo">909<span class="bench-interval">770–1,046</span></td>
                   <td>$0.546</td>
                   <td>6.32s</td>
                   <td>43</td>
                   <td class="bench-record"><span aria-label="19 wins, 22 losses, 2 draws">19 / 22 / 2</span></td>
                 </tr>
                 <tr data-model="inkling">
-                  <td class="bench-rank">20</td>
+                  <td class="bench-rank">21</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="inkling" aria-pressed="false">Inkling 2 Small</button><span class="bench-provider">Thinking Machines </span></th>
-                  <td class="bench-elo">889<span class="bench-interval">745–1,039</span></td>
+                  <td class="bench-elo">885<span class="bench-interval">741–1,034</span></td>
                   <td>$0.018</td>
                   <td>3.56s</td>
                   <td>36</td>
                   <td class="bench-record"><span aria-label="14 wins, 9 losses, 13 draws">14 / 9 / 13</span></td>
                 </tr>
                 <tr data-model="kimi31">
-                  <td class="bench-rank">21</td>
+                  <td class="bench-rank">22</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="kimi31" aria-pressed="false">Kimi K3.1 Pro</button><span class="bench-provider">Moonshot AI </span></th>
-                  <td class="bench-elo">866<span class="bench-interval">745–985</span></td>
+                  <td class="bench-elo">863<span class="bench-interval">742–981</span></td>
                   <td>$0.042</td>
                   <td>8.31s</td>
                   <td>56</td>
                   <td class="bench-record"><span aria-label="23 wins, 22 losses, 11 draws">23 / 22 / 11</span></td>
                 </tr>
                 <tr data-model="wonder">
-                  <td class="bench-rank">22</td>
+                  <td class="bench-rank">23</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="wonder" aria-pressed="false">Muse Wonder</button><span class="bench-provider">Meta </span></th>
-                  <td class="bench-elo">865<span class="bench-interval">719–1,008</span></td>
+                  <td class="bench-elo">861<span class="bench-interval">716–1,005</span></td>
                   <td>$0.048</td>
                   <td>9.36s</td>
                   <td>36</td>
                   <td class="bench-record"><span aria-label="10 wins, 19 losses, 7 draws">10 / 19 / 7</span></td>
                 </tr>
                 <tr data-model="muse">
-                  <td class="bench-rank">23</td>
+                  <td class="bench-rank">24</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="muse" aria-pressed="false">Muse Spark 1.3</button><span class="bench-provider">Meta </span></th>
-                  <td class="bench-elo">864<span class="bench-interval">784–942</span></td>
+                  <td class="bench-elo">860<span class="bench-interval">781–938</span></td>
                   <td>$0.038</td>
                   <td>7.90s</td>
                   <td>161</td>
                   <td class="bench-record"><span aria-label="62 wins, 64 losses, 35 draws">62 / 64 / 35</span></td>
                 </tr>
                 <tr data-model="sol6">
-                  <td class="bench-rank">24</td>
+                  <td class="bench-rank">25</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="sol6" aria-pressed="false">GPT-6 Sol</button><span class="bench-provider">OpenAI </span></th>
-                  <td class="bench-elo">829<span class="bench-interval">742–914</span></td>
-                  <td>$0.016</td>
-                  <td>4.99s</td>
-                  <td>126</td>
-                  <td class="bench-record"><span aria-label="36 wins, 64 losses, 26 draws">36 / 64 / 26</span></td>
+                  <td class="bench-elo">824<span class="bench-interval">737–908</span></td>
+                  <td>$0.017</td>
+                  <td>4.94s</td>
+                  <td>128</td>
+                  <td class="bench-record"><span aria-label="36 wins, 66 losses, 26 draws">36 / 66 / 26</span></td>
                 </tr>
                 <tr data-model="qwen_flash">
-                  <td class="bench-rank">25</td>
+                  <td class="bench-rank">26</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="qwen_flash" aria-pressed="false">Qwen3.8-Flash</button><span class="bench-provider">Alibaba </span></th>
-                  <td class="bench-elo">822<span class="bench-interval">718–925</span></td>
+                  <td class="bench-elo">816<span class="bench-interval">714–916</span></td>
                   <td>$0.0049</td>
-                  <td>7.26s</td>
-                  <td>72</td>
-                  <td class="bench-record"><span aria-label="18 wins, 18 losses, 36 draws">18 / 18 / 36</span></td>
+                  <td>7.25s</td>
+                  <td>76</td>
+                  <td class="bench-record"><span aria-label="18 wins, 21 losses, 37 draws">18 / 21 / 37</span></td>
                 </tr>
                 <tr data-model="mimo_flash">
-                  <td class="bench-rank">26</td>
+                  <td class="bench-rank">27</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="mimo_flash" aria-pressed="false">MiMo-V2.6-Flash</button><span class="bench-provider">Xiaomi </span></th>
-                  <td class="bench-elo">795<span class="bench-interval">643–940</span></td>
+                  <td class="bench-elo">791<span class="bench-interval">639–936</span></td>
                   <td>$0.014</td>
                   <td>6.47s</td>
                   <td>30</td>
@@ -346,97 +355,97 @@
                 <tr data-model="mistral">
                   <td class="bench-rank">27</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="mistral" aria-pressed="false">Mistral Large 4</button><span class="bench-provider">Mistral </span></th>
-                  <td class="bench-elo">794<span class="bench-interval">642–940</span></td>
+                  <td class="bench-elo">791<span class="bench-interval">639–937</span></td>
                   <td>$0.057</td>
                   <td>13.71s</td>
                   <td>30</td>
                   <td class="bench-record"><span aria-label="3 wins, 10 losses, 17 draws">3 / 10 / 17</span></td>
                 </tr>
                 <tr data-model="luna">
-                  <td class="bench-rank">28</td>
+                  <td class="bench-rank">29</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="luna" aria-pressed="false">GPT-5.6 Luna</button><span class="bench-provider">OpenAI <span class="bench-frontier-badge">Frontier</span></span></th>
-                  <td class="bench-elo">782<span class="bench-interval">694–867</span></td>
+                  <td class="bench-elo">779<span class="bench-interval">692–864</span></td>
                   <td>$0.0026</td>
                   <td>5.61s</td>
                   <td>116</td>
                   <td class="bench-record"><span aria-label="25 wins, 46 losses, 45 draws">25 / 46 / 45</span></td>
                 </tr>
                 <tr data-model="glm">
-                  <td class="bench-rank">29</td>
+                  <td class="bench-rank">30</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="glm" aria-pressed="false">GLM-5.3-Flash</button><span class="bench-provider">Z.ai </span></th>
-                  <td class="bench-elo">764<span class="bench-interval">647–877</span></td>
+                  <td class="bench-elo">761<span class="bench-interval">644–873</span></td>
                   <td>$0.0097</td>
                   <td>4.67s</td>
                   <td>62</td>
                   <td class="bench-record"><span aria-label="12 wins, 30 losses, 20 draws">12 / 30 / 20</span></td>
                 </tr>
                 <tr data-model="haiku55">
-                  <td class="bench-rank">30</td>
+                  <td class="bench-rank">31</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="haiku55" aria-pressed="false">Claude Haiku 5.5</button><span class="bench-provider">Anthropic </span></th>
-                  <td class="bench-elo">762<span class="bench-interval">639–880</span></td>
+                  <td class="bench-elo">759<span class="bench-interval">636–877</span></td>
                   <td>$0.0064</td>
                   <td>8.16s</td>
                   <td>52</td>
                   <td class="bench-record"><span aria-label="6 wins, 22 losses, 24 draws">6 / 22 / 24</span></td>
                 </tr>
                 <tr data-model="sol">
-                  <td class="bench-rank">31</td>
+                  <td class="bench-rank">32</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="sol" aria-pressed="false">GPT-5.6 Sol</button><span class="bench-provider">OpenAI </span></th>
-                  <td class="bench-elo">746<span class="bench-interval">647–841</span></td>
+                  <td class="bench-elo">743<span class="bench-interval">644–838</span></td>
                   <td>$0.030</td>
                   <td>5.72s</td>
                   <td>95</td>
                   <td class="bench-record"><span aria-label="20 wins, 51 losses, 24 draws">20 / 51 / 24</span></td>
                 </tr>
                 <tr data-model="kimi">
-                  <td class="bench-rank">32</td>
+                  <td class="bench-rank">33</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="kimi" aria-pressed="false">Kimi K3</button><span class="bench-provider">Moonshot AI </span></th>
-                  <td class="bench-elo">732<span class="bench-interval">598–859</span></td>
+                  <td class="bench-elo">728<span class="bench-interval">595–855</span></td>
                   <td>$0.097</td>
                   <td>5.66s</td>
                   <td>56</td>
                   <td class="bench-record"><span aria-label="12 wins, 35 losses, 9 draws">12 / 35 / 9</span></td>
                 </tr>
                 <tr data-model="mimo_pro">
-                  <td class="bench-rank">33</td>
+                  <td class="bench-rank">34</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="mimo_pro" aria-pressed="false">MiMo-V2.6-Pro</button><span class="bench-provider">Xiaomi </span></th>
-                  <td class="bench-elo">713<span class="bench-interval">564–854</span></td>
+                  <td class="bench-elo">710<span class="bench-interval">560–850</span></td>
                   <td>$0.015</td>
                   <td>7.83s</td>
                   <td>32</td>
                   <td class="bench-record"><span aria-label="5 wins, 14 losses, 13 draws">5 / 14 / 13</span></td>
                 </tr>
-                <tr data-model="qwen_max">
-                  <td class="bench-rank">34</td>
-                  <th scope="row"><button class="bench-model-button" type="button" data-select="qwen_max" aria-pressed="false">Qwen3.8-Max</button><span class="bench-provider">Alibaba </span></th>
-                  <td class="bench-elo">710<span class="bench-interval">567–844</span></td>
-                  <td>$0.038</td>
-                  <td>10.21s</td>
-                  <td>41</td>
-                  <td class="bench-record"><span aria-label="3 wins, 22 losses, 16 draws">3 / 22 / 16</span></td>
-                </tr>
                 <tr data-model="luna6">
                   <td class="bench-rank">35</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="luna6" aria-pressed="false">GPT-6 Luna</button><span class="bench-provider">OpenAI <span class="bench-frontier-badge">Frontier</span></span></th>
-                  <td class="bench-elo">707<span class="bench-interval">609–801</span></td>
+                  <td class="bench-elo">706<span class="bench-interval">607–800</span></td>
                   <td>$0.0011</td>
                   <td>4.83s</td>
                   <td>106</td>
                   <td class="bench-record"><span aria-label="1 wins, 49 losses, 56 draws">1 / 49 / 56</span></td>
                 </tr>
-                <tr data-model="mini">
+                <tr data-model="qwen_max">
                   <td class="bench-rank">36</td>
+                  <th scope="row"><button class="bench-model-button" type="button" data-select="qwen_max" aria-pressed="false">Qwen3.8-Max</button><span class="bench-provider">Alibaba </span></th>
+                  <td class="bench-elo">705<span class="bench-interval">563–838</span></td>
+                  <td>$0.038</td>
+                  <td>10.21s</td>
+                  <td>41</td>
+                  <td class="bench-record"><span aria-label="3 wins, 22 losses, 16 draws">3 / 22 / 16</span></td>
+                </tr>
+                <tr data-model="mini">
+                  <td class="bench-rank">37</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="mini" aria-pressed="false">Inkling 2 Mini</button><span class="bench-provider">Thinking Machines </span></th>
-                  <td class="bench-elo">644<span class="bench-interval">414–850</span></td>
+                  <td class="bench-elo">641<span class="bench-interval">411–846</span></td>
                   <td>$0.019</td>
                   <td>4.18s</td>
                   <td>13</td>
                   <td class="bench-record"><span aria-label="3 wins, 8 losses, 2 draws">3 / 8 / 2</span></td>
                 </tr>
                 <tr data-model="grok">
-                  <td class="bench-rank">37</td>
+                  <td class="bench-rank">38</td>
                   <th scope="row"><button class="bench-model-button" type="button" data-select="grok" aria-pressed="false">Grok 4.6</button><span class="bench-provider">xAI </span></th>
-                  <td class="bench-elo">504<span class="bench-interval">244–703</span></td>
+                  <td class="bench-elo">500<span class="bench-interval">241–700</span></td>
                   <td>$0.213</td>
                   <td>3.26s</td>
                   <td>31</td>
@@ -465,6 +474,6 @@
         <footer class="bench-footer"><a href="/" class="back-link">← Back to home</a></footer>
       </main>
     </div>
-    <script id="bench-data" type="application/json">{"schemaVersion":1,"asOf":"2026-11-23","generatedAt":"2026-11-23T15:37:47+00:00","conditions":{"minecraft":"26.2","slowdown":20,"reasoning":"low","harness":"Pi"},"counts":{"models":37,"games":1379,"decisive":1116,"draws":263},"method":"Score-based Bradley-Terry with Jeffreys-information penalty; nominal 95% profile pseudo-likelihood intervals","anchor":"DeepSeek-V4.1-Flash fixed at 1000; intervals profile each model's strength difference from DeepSeek. The anchor has no estimated interval.","costMethod":"Provider charges per active real-time minute, except Muse Spark 1.3, whose recorded token usage is repriced at regular rates instead of contributor rates. Ratio of summed costs to summed active time. Missing charges are not imputed.","actionMethod":"Pooled median request dispatch to successful tool-call completion. Includes provider/network latency and generation; excludes physical input duration, failures and recovery pauses.","models":[{"id":"sol62","name":"GPT-6.2 Sol","provider":"OpenAI","elo":1483.3239998202516,"rating":1483,"ciLow":1372.8114950414397,"ciHigh":1598.9013119152519,"wins":79,"losses":36,"draws":7,"games":122,"cost":0.01688574166504192,"actionSeconds":2.908,"costDuels":122,"actionSamples":8048,"frontier":true,"anchor":false,"rank":1},{"id":"astra","name":"GPT-6 Astra","provider":"OpenAI","elo":1439.6398831192275,"rating":1440,"ciLow":1327.1476220410304,"ciHigh":1558.1049774335502,"wins":84,"losses":30,"draws":7,"games":121,"cost":0.14253589365638242,"actionSeconds":5.1295,"costDuels":102,"actionSamples":7226,"frontier":false,"anchor":false,"rank":2},{"id":"astra62","name":"GPT-6.2 Astra","provider":"OpenAI","elo":1437.2068696256638,"rating":1437,"ciLow":1326.2231591619275,"ciHigh":1552.8045457368244,"wins":59,"losses":43,"draws":13,"games":115,"cost":0.03177274496172762,"actionSeconds":3.1895,"costDuels":111,"actionSamples":4262,"frontier":false,"anchor":false,"rank":3},{"id":"opus55","name":"Claude Opus 5.5","provider":"Anthropic","elo":1356.070971781548,"rating":1356,"ciLow":1238.1169873994984,"ciHigh":1479.4278516505055,"wins":48,"losses":28,"draws":2,"games":78,"cost":0.15077435335698297,"actionSeconds":6.418,"costDuels":78,"actionSamples":8050,"frontier":false,"anchor":false,"rank":4},{"id":"terra61","name":"GPT-6.1 Terra","provider":"OpenAI","elo":1338.3417709147202,"rating":1338,"ciLow":1230.1658662096079,"ciHigh":1451.4340128305566,"wins":51,"losses":43,"draws":20,"games":114,"cost":0.012298277351293936,"actionSeconds":3.805,"costDuels":112,"actionSamples":10293,"frontier":true,"anchor":false,"rank":5},{"id":"sol61","name":"GPT-6.1 Sol","provider":"OpenAI","elo":1293.9888154255075,"rating":1294,"ciLow":1201.1150346944412,"ciHigh":1392.3407964581838,"wins":105,"losses":82,"draws":13,"games":200,"cost":0.017368312641028394,"actionSeconds":4.15,"costDuels":199,"actionSamples":14058,"frontier":false,"anchor":false,"rank":6},{"id":"argon","name":"Gemini 4 Argon","provider":"Google","elo":1261.8790062012179,"rating":1262,"ciLow":1122.9201655869524,"ciHigh":1402.0667773455964,"wins":14,"losses":21,"draws":7,"games":42,"cost":0.05916913346037991,"actionSeconds":8.34,"costDuels":42,"actionSamples":3748,"frontier":false,"anchor":false,"rank":7},{"id":"gemini","name":"Gemini 3.8 Flash","provider":"Google","elo":1206.3532817625746,"rating":1206,"ciLow":1100.5384411531081,"ciHigh":1317.474426632992,"wins":68,"losses":23,"draws":7,"games":98,"cost":0.06933362584131467,"actionSeconds":5.484,"costDuels":80,"actionSamples":8691,"frontier":false,"anchor":false,"rank":8},{"id":"fable","name":"Claude Fable 5.1","provider":"Anthropic","elo":1153.734305984881,"rating":1154,"ciLow":1015.6256544997548,"ciHigh":1295.5630328815676,"wins":28,"losses":21,"draws":1,"games":50,"cost":0.20841776627335556,"actionSeconds":7.467499999999999,"costDuels":32,"actionSamples":3430,"frontier":false,"anchor":false,"rank":9},{"id":"ember","name":"Muse Ember","provider":"Meta","elo":1106.0795183599669,"rating":1106,"ciLow":960.1414783332507,"ciHigh":1254.6683768607654,"wins":14,"losses":16,"draws":1,"games":31,"cost":0.0027652478655199376,"actionSeconds":3.495,"costDuels":31,"actionSamples":4162,"frontier":true,"anchor":false,"rank":10},{"id":"deepseek1017","name":"DeepSeek-V4.1-Flash-1017","provider":"DeepSeek","elo":1057.4671327393226,"rating":1057,"ciLow":986.0456538577671,"ciHigh":1130.2240462782643,"wins":90,"losses":44,"draws":21,"games":155,"cost":0.003990341899981452,"actionSeconds":3.83,"costDuels":155,"actionSamples":22749,"frontier":false,"anchor":false,"rank":11},{"id":"fable52","name":"Claude Fable 5.2","provider":"Anthropic","elo":1035.8024740222331,"rating":1036,"ciLow":900.7736153318444,"ciHigh":1170.8835915466523,"wins":12,"losses":17,"draws":4,"games":33,"cost":0.12908437827510919,"actionSeconds":9.95,"costDuels":33,"actionSamples":2431,"frontier":false,"anchor":false,"rank":12},{"id":"hydrogen","name":"Gemini 4 Hydrogen","provider":"Google","elo":1028.9701925217712,"rating":1029,"ciLow":892.2375798739102,"ciHigh":1168.5137398382212,"wins":13,"losses":10,"draws":9,"games":32,"cost":0.06296821562235394,"actionSeconds":6.04,"costDuels":32,"actionSamples":3715,"frontier":false,"anchor":false,"rank":13},{"id":"deepseek","name":"DeepSeek-V4.1-Flash","provider":"DeepSeek","elo":1000.0,"rating":1000,"ciLow":1000.0,"ciHigh":1000.0,"wins":122,"losses":96,"draws":29,"games":247,"cost":0.004357416296845898,"actionSeconds":3.802,"costDuels":229,"actionSamples":33526,"frontier":false,"anchor":true,"rank":14},{"id":"sonnet55","name":"Claude Sonnet 5.5","provider":"Anthropic","elo":985.3608128135978,"rating":985,"ciLow":839.360483984249,"ciHigh":1130.8679012079747,"wins":14,"losses":17,"draws":0,"games":31,"cost":0.15404749616566796,"actionSeconds":4.765,"costDuels":31,"actionSamples":3637,"frontier":false,"anchor":false,"rank":15},{"id":"carbon","name":"Gemini 4 Carbon","provider":"Google","elo":981.3229874717865,"rating":981,"ciLow":841.5833367751733,"ciHigh":1119.571311996431,"wins":10,"losses":14,"draws":9,"games":33,"cost":0.04016663272727273,"actionSeconds":10.413,"costDuels":33,"actionSamples":2463,"frontier":false,"anchor":false,"rank":16},{"id":"grok47","name":"Grok 4.7","provider":"xAI","elo":961.6205017885967,"rating":962,"ciLow":820.0761356873061,"ciHigh":1102.8418314817943,"wins":18,"losses":20,"draws":2,"games":40,"cost":0.1357066798020652,"actionSeconds":5.297499999999999,"costDuels":40,"actionSamples":5228,"frontier":false,"anchor":false,"rank":17},{"id":"neon","name":"Gemini 4 Neon","provider":"Google","elo":958.2461286669875,"rating":958,"ciLow":792.7693082157609,"ciHigh":1121.0828781070124,"wins":8,"losses":10,"draws":4,"games":22,"cost":0.055817762005135475,"actionSeconds":15.271,"costDuels":22,"actionSamples":1414,"frontier":false,"anchor":false,"rank":18},{"id":"fable5","name":"Claude Fable 5","provider":"Anthropic","elo":911.839163370257,"rating":912,"ciLow":773.0534541587192,"ciHigh":1049.8032060564794,"wins":19,"losses":22,"draws":2,"games":43,"cost":0.5456441260206506,"actionSeconds":6.318,"costDuels":43,"actionSamples":5161,"frontier":false,"anchor":false,"rank":19},{"id":"inkling","name":"Inkling 2 Small","provider":"Thinking Machines","elo":889.3236387692418,"rating":889,"ciLow":744.5155101738719,"ciHigh":1038.6862622938766,"wins":14,"losses":9,"draws":13,"games":36,"cost":0.018253092828107543,"actionSeconds":3.5595,"costDuels":36,"actionSamples":5474,"frontier":false,"anchor":false,"rank":20},{"id":"kimi31","name":"Kimi K3.1 Pro","provider":"Moonshot AI","elo":866.1494015751769,"rating":866,"ciLow":745.2481783958883,"ciHigh":985.0057842733545,"wins":23,"losses":22,"draws":11,"games":56,"cost":0.04215607792207792,"actionSeconds":8.313500000000001,"costDuels":56,"actionSamples":4700,"frontier":false,"anchor":false,"rank":21},{"id":"wonder","name":"Muse Wonder","provider":"Meta","elo":864.9104998937805,"rating":865,"ciLow":718.8617338597953,"ciHigh":1008.361535048304,"wins":10,"losses":19,"draws":7,"games":36,"cost":0.048096224093950035,"actionSeconds":9.3635,"costDuels":36,"actionSamples":2782,"frontier":false,"anchor":false,"rank":22},{"id":"muse","name":"Muse Spark 1.3","provider":"Meta","elo":863.782532943469,"rating":864,"ciLow":784.3759239379012,"ciHigh":941.676697419274,"wins":62,"losses":64,"draws":35,"games":161,"cost":0.03844066582883441,"actionSeconds":7.902,"costDuels":142,"actionSamples":14139,"frontier":false,"anchor":false,"rank":23},{"id":"sol6","name":"GPT-6 Sol","provider":"OpenAI","elo":829.1087035259544,"rating":829,"ciLow":741.8438829071038,"ciHigh":914.1113700157952,"wins":36,"losses":64,"draws":26,"games":126,"cost":0.01647035959653825,"actionSeconds":4.988,"costDuels":126,"actionSamples":6712,"frontier":false,"anchor":false,"rank":24},{"id":"qwen_flash","name":"Qwen3.8-Flash","provider":"Alibaba","elo":822.4892948511758,"rating":822,"ciLow":718.1484745459875,"ciHigh":925.2517732142101,"wins":18,"losses":18,"draws":36,"games":72,"cost":0.004856441567039602,"actionSeconds":7.263,"costDuels":72,"actionSamples":7815,"frontier":false,"anchor":false,"rank":25},{"id":"mimo_flash","name":"MiMo-V2.6-Flash","provider":"Xiaomi","elo":794.7882054077279,"rating":795,"ciLow":642.7376490794616,"ciHigh":940.2313208649418,"wins":6,"losses":13,"draws":11,"games":30,"cost":0.013540618070984098,"actionSeconds":6.466,"costDuels":30,"actionSamples":3621,"frontier":false,"anchor":false,"rank":26},{"id":"mistral","name":"Mistral Large 4","provider":"Mistral","elo":794.071096848607,"rating":794,"ciLow":642.311254698343,"ciHigh":940.4624168677633,"wins":3,"losses":10,"draws":17,"games":30,"cost":0.05742180218154927,"actionSeconds":13.709,"costDuels":29,"actionSamples":1507,"frontier":false,"anchor":false,"rank":27},{"id":"luna","name":"GPT-5.6 Luna","provider":"OpenAI","elo":782.1738225968422,"rating":782,"ciLow":694.4984062474653,"ciHigh":867.1392504792526,"wins":25,"losses":46,"draws":45,"games":116,"cost":0.002622099026742657,"actionSeconds":5.614,"costDuels":116,"actionSamples":8131,"frontier":true,"anchor":false,"rank":28},{"id":"glm","name":"GLM-5.3-Flash","provider":"Z.ai","elo":764.0277434360504,"rating":764,"ciLow":647.37529005962,"ciHigh":876.5633961020434,"wins":12,"losses":30,"draws":20,"games":62,"cost":0.009686029854830934,"actionSeconds":4.665,"costDuels":44,"actionSamples":6279,"frontier":false,"anchor":false,"rank":29},{"id":"haiku55","name":"Claude Haiku 5.5","provider":"Anthropic","elo":761.8847374973285,"rating":762,"ciLow":638.70679286828,"ciHigh":880.4560335465874,"wins":6,"losses":22,"draws":24,"games":52,"cost":0.006438936294662695,"actionSeconds":8.162500000000001,"costDuels":52,"actionSamples":4360,"frontier":false,"anchor":false,"rank":30},{"id":"sol","name":"GPT-5.6 Sol","provider":"OpenAI","elo":745.8513761537797,"rating":746,"ciLow":646.9056238691014,"ciHigh":841.4980443630752,"wins":20,"losses":51,"draws":24,"games":95,"cost":0.029671585561204694,"actionSeconds":5.717,"costDuels":77,"actionSamples":5827,"frontier":false,"anchor":false,"rank":31},{"id":"kimi","name":"Kimi K3","provider":"Moonshot AI","elo":731.8001463537203,"rating":732,"ciLow":598.4444047720473,"ciHigh":858.8888725420991,"wins":12,"losses":35,"draws":9,"games":56,"cost":0.0965660446281335,"actionSeconds":5.658,"costDuels":56,"actionSamples":7498,"frontier":false,"anchor":false,"rank":32},{"id":"mimo_pro","name":"MiMo-V2.6-Pro","provider":"Xiaomi","elo":713.3178542843025,"rating":713,"ciLow":563.7326063545944,"ciHigh":853.8848962388689,"wins":5,"losses":14,"draws":13,"games":32,"cost":0.01461013152110412,"actionSeconds":7.8315,"costDuels":32,"actionSamples":1918,"frontier":false,"anchor":false,"rank":33},{"id":"qwen_max","name":"Qwen3.8-Max","provider":"Alibaba","elo":710.0180087608677,"rating":710,"ciLow":566.9561079590128,"ciHigh":843.5378391566201,"wins":3,"losses":22,"draws":16,"games":41,"cost":0.038408891363589374,"actionSeconds":10.205,"costDuels":41,"actionSamples":3638,"frontier":false,"anchor":false,"rank":34},{"id":"luna6","name":"GPT-6 Luna","provider":"OpenAI","elo":707.3105564085587,"rating":707,"ciLow":608.8234523816741,"ciHigh":801.2129443734168,"wins":1,"losses":49,"draws":56,"games":106,"cost":0.001094985328300789,"actionSeconds":4.826,"costDuels":106,"actionSamples":6505,"frontier":true,"anchor":false,"rank":35},{"id":"mini","name":"Inkling 2 Mini","provider":"Thinking Machines","elo":644.1443482028649,"rating":644,"ciLow":414.0816004452071,"ciHigh":850.1337208041873,"wins":3,"losses":8,"draws":2,"games":13,"cost":0.01949245644230769,"actionSeconds":4.181,"costDuels":13,"actionSamples":2259,"frontier":false,"anchor":false,"rank":36},{"id":"grok","name":"Grok 4.6","provider":"xAI","elo":503.7727674602454,"rating":504,"ciLow":243.99022394090298,"ciHigh":703.4146276920933,"wins":1,"losses":27,"draws":3,"games":31,"cost":0.21322011033369212,"actionSeconds":3.2595,"costDuels":31,"actionSamples":4728,"frontier":false,"anchor":false,"rank":37}],"headToHead":[{"a":"argon","b":"astra","aWins":2,"bWins":4,"draws":0},{"a":"argon","b":"astra62","aWins":1,"bWins":4,"draws":1},{"a":"argon","b":"deepseek","aWins":2,"bWins":0,"draws":1},{"a":"argon","b":"fable","aWins":2,"bWins":0,"draws":1},{"a":"argon","b":"gemini","aWins":4,"bWins":0,"draws":1},{"a":"argon","b":"neon","aWins":1,"bWins":0,"draws":0},{"a":"argon","b":"opus55","aWins":0,"bWins":4,"draws":2},{"a":"argon","b":"sol61","aWins":2,"bWins":3,"draws":1},{"a":"argon","b":"sol62","aWins":0,"bWins":6,"draws":0},{"a":"astra","b":"astra62","aWins":9,"bWins":12,"draws":4},{"a":"astra","b":"deepseek","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"fable","aWins":6,"bWins":0,"draws":0},{"a":"astra","b":"fable5","aWins":6,"bWins":0,"draws":0},{"a":"astra","b":"fable52","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"gemini","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"grok47","aWins":6,"bWins":1,"draws":0},{"a":"astra","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"luna6","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"muse","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"opus55","aWins":9,"bWins":2,"draws":0},{"a":"astra","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"sol61","aWins":9,"bWins":1,"draws":0},{"a":"astra","b":"sol62","aWins":2,"bWins":9,"draws":0},{"a":"astra","b":"terra61","aWins":4,"bWins":2,"draws":3},{"a":"astra","b":"wonder","aWins":2,"bWins":1,"draws":0},{"a":"astra62","b":"deepseek1017","aWins":2,"bWins":0,"draws":0},{"a":"astra62","b":"gemini","aWins":2,"bWins":0,"draws":0},{"a":"astra62","b":"opus55","aWins":5,"bWins":3,"draws":0},{"a":"astra62","b":"sol61","aWins":9,"bWins":8,"draws":1},{"a":"astra62","b":"sol62","aWins":16,"bWins":16,"draws":1},{"a":"astra62","b":"terra61","aWins":9,"bWins":6,"draws":6},{"a":"carbon","b":"deepseek","aWins":5,"bWins":5,"draws":3},{"a":"carbon","b":"luna6","aWins":0,"bWins":0,"draws":3},{"a":"carbon","b":"neon","aWins":1,"bWins":2,"draws":2},{"a":"carbon","b":"sol6","aWins":2,"bWins":0,"draws":1},{"a":"carbon","b":"sol61","aWins":1,"bWins":2,"draws":0},{"a":"carbon","b":"terra61","aWins":1,"bWins":5,"draws":0},{"a":"deepseek","b":"deepseek1017","aWins":20,"bWins":24,"draws":6},{"a":"deepseek","b":"ember","aWins":4,"bWins":8,"draws":1},{"a":"deepseek","b":"fable","aWins":0,"bWins":3,"draws":0},{"a":"deepseek","b":"fable5","aWins":2,"bWins":3,"draws":0},{"a":"deepseek","b":"fable52","aWins":6,"bWins":9,"draws":3},{"a":"deepseek","b":"gemini","aWins":1,"bWins":2,"draws":0},{"a":"deepseek","b":"glm","aWins":2,"bWins":1,"draws":0},{"a":"deepseek","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"deepseek","b":"grok47","aWins":4,"bWins":1,"draws":0},{"a":"deepseek","b":"haiku55","aWins":2,"bWins":0,"draws":1},{"a":"deepseek","b":"hydrogen","aWins":4,"bWins":8,"draws":3},{"a":"deepseek","b":"kimi","aWins":2,"bWins":1,"draws":0},{"a":"deepseek","b":"kimi31","aWins":2,"bWins":0,"draws":1},{"a":"deepseek","b":"luna","aWins":12,"bWins":3,"draws":0},{"a":"deepseek","b":"luna6","aWins":7,"bWins":0,"draws":3},{"a":"deepseek","b":"mimo_flash","aWins":5,"bWins":0,"draws":0},{"a":"deepseek","b":"mimo_pro","aWins":5,"bWins":0,"draws":0},{"a":"deepseek","b":"mistral","aWins":2,"bWins":1,"draws":2},{"a":"deepseek","b":"muse","aWins":8,"bWins":4,"draws":1},{"a":"deepseek","b":"opus55","aWins":0,"bWins":5,"draws":0},{"a":"deepseek","b":"qwen_flash","aWins":4,"bWins":2,"draws":2},{"a":"deepseek","b":"qwen_max","aWins":3,"bWins":0,"draws":0},{"a":"deepseek","b":"sol","aWins":3,"bWins":3,"draws":0},{"a":"deepseek","b":"sol6","aWins":10,"bWins":0,"draws":0},{"a":"deepseek","b":"sol61","aWins":2,"bWins":3,"draws":0},{"a":"deepseek","b":"sonnet55","aWins":2,"bWins":5,"draws":0},{"a":"deepseek","b":"terra61","aWins":0,"bWins":0,"draws":1},{"a":"deepseek","b":"wonder","aWins":2,"bWins":0,"draws":1},{"a":"deepseek1017","b":"gemini","aWins":3,"bWins":6,"draws":1},{"a":"deepseek1017","b":"glm","aWins":6,"bWins":1,"draws":3},{"a":"deepseek1017","b":"haiku55","aWins":8,"bWins":0,"draws":2},{"a":"deepseek1017","b":"kimi31","aWins":6,"bWins":0,"draws":0},{"a":"deepseek1017","b":"luna","aWins":7,"bWins":1,"draws":2},{"a":"deepseek1017","b":"luna6","aWins":8,"bWins":0,"draws":2},{"a":"deepseek1017","b":"muse","aWins":8,"bWins":1,"draws":1},{"a":"deepseek1017","b":"neon","aWins":3,"bWins":2,"draws":0},{"a":"deepseek1017","b":"sol","aWins":8,"bWins":1,"draws":1},{"a":"deepseek1017","b":"sol6","aWins":7,"bWins":2,"draws":1},{"a":"deepseek1017","b":"sol61","aWins":2,"bWins":6,"draws":2},{"a":"deepseek1017","b":"sol62","aWins":0,"bWins":2,"draws":0},{"a":"ember","b":"luna6","aWins":3,"bWins":0,"draws":0},{"a":"ember","b":"sol61","aWins":0,"bWins":6,"draws":0},{"a":"ember","b":"terra61","aWins":3,"bWins":6,"draws":0},{"a":"fable","b":"fable5","aWins":6,"bWins":0,"draws":0},{"a":"fable","b":"gemini","aWins":1,"bWins":2,"draws":0},{"a":"fable","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"grok47","aWins":2,"bWins":0,"draws":0},{"a":"fable","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"muse","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"opus55","aWins":0,"bWins":9,"draws":0},{"a":"fable","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"sol61","aWins":1,"bWins":2,"draws":0},{"a":"fable5","b":"gemini","aWins":0,"bWins":3,"draws":0},{"a":"fable5","b":"glm","aWins":0,"bWins":2,"draws":1},{"a":"fable5","b":"grok","aWins":2,"bWins":0,"draws":0},{"a":"fable5","b":"kimi","aWins":6,"bWins":2,"draws":1},{"a":"fable5","b":"muse","aWins":5,"bWins":1,"draws":0},{"a":"fable5","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"fable52","b":"sol6","aWins":2,"bWins":1,"draws":0},{"a":"fable52","b":"sol61","aWins":1,"bWins":5,"draws":0},{"a":"fable52","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"gemini","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"grok47","aWins":3,"bWins":1,"draws":1},{"a":"gemini","b":"haiku55","aWins":2,"bWins":0,"draws":1},{"a":"gemini","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"kimi31","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"mimo_flash","aWins":5,"bWins":0,"draws":0},{"a":"gemini","b":"muse","aWins":2,"bWins":1,"draws":0},{"a":"gemini","b":"opus55","aWins":1,"bWins":2,"draws":0},{"a":"gemini","b":"qwen_flash","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"qwen_max","aWins":7,"bWins":0,"draws":1},{"a":"gemini","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"sol6","aWins":6,"bWins":0,"draws":0},{"a":"gemini","b":"sol61","aWins":3,"bWins":4,"draws":1},{"a":"gemini","b":"sol62","aWins":0,"bWins":1,"draws":1},{"a":"gemini","b":"sonnet55","aWins":5,"bWins":0,"draws":0},{"a":"gemini","b":"wonder","aWins":3,"bWins":0,"draws":0},{"a":"glm","b":"grok","aWins":1,"bWins":0,"draws":2},{"a":"glm","b":"haiku55","aWins":3,"bWins":0,"draws":3},{"a":"glm","b":"kimi","aWins":0,"bWins":3,"draws":0},{"a":"glm","b":"luna","aWins":1,"bWins":1,"draws":3},{"a":"glm","b":"mistral","aWins":1,"bWins":0,"draws":4},{"a":"glm","b":"muse","aWins":0,"bWins":3,"draws":0},{"a":"glm","b":"qwen_flash","aWins":0,"bWins":1,"draws":2},{"a":"glm","b":"qwen_max","aWins":1,"bWins":0,"draws":2},{"a":"glm","b":"sol","aWins":1,"bWins":2,"draws":0},{"a":"glm","b":"wonder","aWins":0,"bWins":3,"draws":0},{"a":"grok","b":"grok47","aWins":0,"bWins":5,"draws":0},{"a":"grok","b":"kimi","aWins":0,"bWins":3,"draws":0},{"a":"grok","b":"muse","aWins":0,"bWins":2,"draws":1},{"a":"grok","b":"sol","aWins":1,"bWins":2,"draws":0},{"a":"grok47","b":"luna","aWins":4,"bWins":0,"draws":1},{"a":"grok47","b":"muse","aWins":3,"bWins":2,"draws":0},{"a":"grok47","b":"sonnet55","aWins":1,"bWins":2,"draws":0},{"a":"grok47","b":"wonder","aWins":2,"bWins":1,"draws":0},{"a":"haiku55","b":"luna","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"luna6","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"mimo_pro","aWins":1,"bWins":1,"draws":1},{"a":"haiku55","b":"muse","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"qwen_max","aWins":1,"bWins":0,"draws":2},{"a":"haiku55","b":"sol","aWins":2,"bWins":1,"draws":3},{"a":"haiku55","b":"sol6","aWins":1,"bWins":1,"draws":1},{"a":"haiku55","b":"sol61","aWins":0,"bWins":2,"draws":1},{"a":"haiku55","b":"sonnet55","aWins":1,"bWins":2,"draws":0},{"a":"hydrogen","b":"luna6","aWins":3,"bWins":0,"draws":3},{"a":"hydrogen","b":"neon","aWins":1,"bWins":1,"draws":2},{"a":"hydrogen","b":"sol6","aWins":1,"bWins":0,"draws":0},{"a":"hydrogen","b":"sol61","aWins":0,"bWins":2,"draws":1},{"a":"hydrogen","b":"terra61","aWins":0,"bWins":3,"draws":0},{"a":"inkling","b":"luna6","aWins":4,"bWins":0,"draws":8},{"a":"inkling","b":"mini","aWins":2,"bWins":0,"draws":0},{"a":"inkling","b":"sol6","aWins":8,"bWins":4,"draws":4},{"a":"inkling","b":"sol61","aWins":0,"bWins":3,"draws":0},{"a":"inkling","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"kimi","b":"kimi31","aWins":2,"bWins":13,"draws":5},{"a":"kimi","b":"muse","aWins":0,"bWins":3,"draws":0},{"a":"kimi","b":"sol","aWins":0,"bWins":0,"draws":3},{"a":"kimi","b":"wonder","aWins":1,"bWins":2,"draws":0},{"a":"kimi31","b":"luna","aWins":2,"bWins":0,"draws":1},{"a":"kimi31","b":"muse","aWins":4,"bWins":3,"draws":2},{"a":"kimi31","b":"sol","aWins":2,"bWins":0,"draws":1},{"a":"kimi31","b":"sol6","aWins":2,"bWins":3,"draws":1},{"a":"kimi31","b":"sol61","aWins":0,"bWins":3,"draws":0},{"a":"luna","b":"luna6","aWins":7,"bWins":0,"draws":13},{"a":"luna","b":"mimo_flash","aWins":0,"bWins":2,"draws":3},{"a":"luna","b":"mimo_pro","aWins":2,"bWins":1,"draws":2},{"a":"luna","b":"muse","aWins":3,"bWins":7,"draws":5},{"a":"luna","b":"opus55","aWins":0,"bWins":3,"draws":0},{"a":"luna","b":"qwen_flash","aWins":2,"bWins":1,"draws":2},{"a":"luna","b":"sol","aWins":3,"bWins":3,"draws":4},{"a":"luna","b":"sol6","aWins":2,"bWins":2,"draws":6},{"a":"luna","b":"sonnet55","aWins":1,"bWins":1,"draws":0},{"a":"luna6","b":"mini","aWins":0,"bWins":3,"draws":0},{"a":"luna6","b":"mistral","aWins":0,"bWins":1,"draws":4},{"a":"luna6","b":"muse","aWins":0,"bWins":4,"draws":6},{"a":"luna6","b":"qwen_flash","aWins":0,"bWins":2,"draws":3},{"a":"luna6","b":"sol","aWins":1,"bWins":2,"draws":7},{"a":"luna6","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"mimo_flash","b":"mimo_pro","aWins":1,"bWins":0,"draws":4},{"a":"mimo_flash","b":"muse","aWins":2,"bWins":2,"draws":1},{"a":"mimo_flash","b":"qwen_flash","aWins":1,"bWins":1,"draws":3},{"a":"mimo_pro","b":"mini","aWins":3,"bWins":0,"draws":1},{"a":"mimo_pro","b":"muse","aWins":0,"bWins":4,"draws":1},{"a":"mimo_pro","b":"qwen_flash","aWins":0,"bWins":1,"draws":4},{"a":"mini","b":"muse","aWins":0,"bWins":2,"draws":0},{"a":"mini","b":"qwen_flash","aWins":0,"bWins":1,"draws":1},{"a":"mistral","b":"muse","aWins":1,"bWins":2,"draws":2},{"a":"mistral","b":"qwen_flash","aWins":0,"bWins":1,"draws":4},{"a":"mistral","b":"sol61","aWins":0,"bWins":4,"draws":1},{"a":"muse","b":"opus55","aWins":0,"bWins":3,"draws":0},{"a":"muse","b":"qwen_flash","aWins":3,"bWins":1,"draws":4},{"a":"muse","b":"qwen_max","aWins":5,"bWins":2,"draws":1},{"a":"muse","b":"sol","aWins":4,"bWins":2,"draws":0},{"a":"muse","b":"sol6","aWins":5,"bWins":6,"draws":3},{"a":"muse","b":"sol61","aWins":0,"bWins":5,"draws":0},{"a":"muse","b":"sonnet55","aWins":2,"bWins":3,"draws":0},{"a":"muse","b":"wonder","aWins":2,"bWins":0,"draws":4},{"a":"neon","b":"sol6","aWins":3,"bWins":3,"draws":0},{"a":"neon","b":"terra61","aWins":0,"bWins":1,"draws":0},{"a":"opus55","b":"qwen_flash","aWins":3,"bWins":0,"draws":0},{"a":"opus55","b":"sol61","aWins":8,"bWins":5,"draws":0},{"a":"opus55","b":"sol62","aWins":1,"bWins":7,"draws":0},{"a":"opus55","b":"sonnet55","aWins":2,"bWins":1,"draws":0},{"a":"opus55","b":"wonder","aWins":3,"bWins":0,"draws":0},{"a":"qwen_flash","b":"qwen_max","aWins":1,"bWins":1,"draws":8},{"a":"qwen_flash","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"qwen_flash","b":"sol6","aWins":3,"bWins":1,"draws":3},{"a":"qwen_max","b":"sol6","aWins":0,"bWins":4,"draws":2},{"a":"sol","b":"sol6","aWins":3,"bWins":5,"draws":4},{"a":"sol","b":"sol61","aWins":0,"bWins":5,"draws":0},{"a":"sol","b":"wonder","aWins":1,"bWins":1,"draws":1},{"a":"sol6","b":"sol61","aWins":3,"bWins":7,"draws":0},{"a":"sol6","b":"wonder","aWins":1,"bWins":2,"draws":0},{"a":"sol61","b":"sol62","aWins":9,"bWins":27,"draws":1},{"a":"sol61","b":"sonnet55","aWins":3,"bWins":0,"draws":0},{"a":"sol61","b":"terra61","aWins":15,"bWins":14,"draws":3},{"a":"sol61","b":"wonder","aWins":2,"bWins":0,"draws":1},{"a":"sol62","b":"terra61","aWins":11,"bWins":8,"draws":4}]}</script>
+    <script id="bench-data" type="application/json">{"schemaVersion":1,"asOf":"2026-12-04","generatedAt":"2026-12-07T16:40:39+00:00","conditions":{"minecraft":"26.2","slowdown":20,"reasoning":"low","harness":"Pi"},"counts":{"models":38,"games":1419,"decisive":1152,"draws":267},"method":"Score-based Bradley-Terry with Jeffreys-information penalty; nominal 95% profile pseudo-likelihood intervals","anchor":"DeepSeek-V4.1-Flash fixed at 1000; intervals profile each model's strength difference from DeepSeek. The anchor has no estimated interval.","costMethod":"Provider charges per active real-time minute, except Muse Spark 1.3, whose recorded token usage is repriced at regular rates instead of contributor rates. Ratio of summed costs to summed active time. Missing charges are not imputed.","actionMethod":"Pooled median request dispatch to successful tool-call completion. Includes provider/network latency and generation; excludes physical input duration, failures and recovery pauses.","models":[{"id":"sol62","name":"GPT-6.2 Sol","provider":"OpenAI","elo":1478.0841968591599,"rating":1478,"ciLow":1369.376701167579,"ciHigh":1591.568694673082,"wins":79,"losses":36,"draws":7,"games":122,"cost":0.01688574166504192,"actionSeconds":2.908,"costDuels":122,"actionSamples":8048,"frontier":true,"anchor":false,"rank":1},{"id":"astra","name":"GPT-6 Astra","provider":"OpenAI","elo":1434.5751797485536,"rating":1435,"ciLow":1323.5900930871965,"ciHigh":1551.2501912664834,"wins":84,"losses":30,"draws":7,"games":121,"cost":0.14253589365638242,"actionSeconds":5.1295,"costDuels":102,"actionSamples":7226,"frontier":false,"anchor":false,"rank":2},{"id":"astra62","name":"GPT-6.2 Astra","provider":"OpenAI","elo":1431.79258686224,"rating":1432,"ciLow":1322.563389374143,"ciHigh":1545.3331757808714,"wins":59,"losses":43,"draws":13,"games":115,"cost":0.03177274496172762,"actionSeconds":3.1895,"costDuels":111,"actionSamples":4262,"frontier":false,"anchor":false,"rank":3},{"id":"opus55","name":"Claude Opus 5.5","provider":"Anthropic","elo":1351.6853666459976,"rating":1352,"ciLow":1234.9835789778845,"ciHigh":1473.5134437449187,"wins":48,"losses":28,"draws":2,"games":78,"cost":0.15077435335698297,"actionSeconds":6.418,"costDuels":78,"actionSamples":8050,"frontier":false,"anchor":false,"rank":4},{"id":"terra61","name":"GPT-6.1 Terra","provider":"OpenAI","elo":1329.7290237877119,"rating":1330,"ciLow":1224.348348061134,"ciHigh":1439.7639872661991,"wins":52,"losses":44,"draws":20,"games":116,"cost":0.012293960808221566,"actionSeconds":3.809,"costDuels":114,"actionSamples":10468,"frontier":true,"anchor":false,"rank":5},{"id":"sol61","name":"GPT-6.1 Sol","provider":"OpenAI","elo":1290.9168108405258,"rating":1291,"ciLow":1200.174335573316,"ciHigh":1386.751326753607,"wins":107,"losses":82,"draws":13,"games":202,"cost":0.017412792293151083,"actionSeconds":4.139,"costDuels":201,"actionSamples":14201,"frontier":false,"anchor":false,"rank":6},{"id":"argon","name":"Gemini 4 Argon","provider":"Google","elo":1257.3231313927927,"rating":1257,"ciLow":1119.5536505859043,"ciHigh":1396.0657463384937,"wins":14,"losses":21,"draws":7,"games":42,"cost":0.05916913346037991,"actionSeconds":8.34,"costDuels":42,"actionSamples":3748,"frontier":false,"anchor":false,"rank":7},{"id":"gemini","name":"Gemini 3.8 Flash","provider":"Google","elo":1198.3817332168437,"rating":1198,"ciLow":1096.3499556083998,"ciHigh":1305.2518296735275,"wins":70,"losses":24,"draws":8,"games":102,"cost":0.07239241961112611,"actionSeconds":5.533,"costDuels":84,"actionSamples":9129,"frontier":false,"anchor":false,"rank":8},{"id":"fable","name":"Claude Fable 5.1","provider":"Anthropic","elo":1149.7199801339061,"rating":1150,"ciLow":1012.3084975647334,"ciHigh":1290.5954944975288,"wins":28,"losses":21,"draws":1,"games":50,"cost":0.20841776627335556,"actionSeconds":7.467499999999999,"costDuels":32,"actionSamples":3430,"frontier":false,"anchor":false,"rank":9},{"id":"ember","name":"Muse Ember","provider":"Meta","elo":1094.4767451765404,"rating":1094,"ciLow":959.090942903858,"ciHigh":1231.873944876604,"wins":16,"losses":18,"draws":1,"games":35,"cost":0.0028148820216362404,"actionSeconds":3.375,"costDuels":35,"actionSamples":4824,"frontier":true,"anchor":false,"rank":10},{"id":"hydrogen","name":"Gemini 4 Hydrogen","provider":"Google","elo":1077.7769619418302,"rating":1078,"ciLow":948.9568401333527,"ciHigh":1211.5504122358755,"wins":17,"losses":10,"draws":9,"games":36,"cost":0.0636926432885906,"actionSeconds":6.0395,"costDuels":36,"actionSamples":4250,"frontier":false,"anchor":false,"rank":11},{"id":"deepseek1017","name":"DeepSeek-V4.1-Flash-1017","provider":"DeepSeek","elo":1055.3005679786922,"rating":1055,"ciLow":985.1020395693077,"ciHigh":1126.7103361881107,"wins":92,"losses":46,"draws":21,"games":159,"cost":0.003977086425176941,"actionSeconds":3.838,"costDuels":159,"actionSamples":23313,"frontier":false,"anchor":false,"rank":12},{"id":"minimaxm4","name":"MiniMax M4","provider":"MiniMax","elo":1044.8609672078244,"rating":1045,"ciLow":925.8730880816731,"ciHigh":1164.719303996012,"wins":18,"losses":18,"draws":4,"games":40,"cost":0.025448835865460612,"actionSeconds":4.402,"costDuels":40,"actionSamples":5547,"frontier":false,"anchor":false,"rank":13},{"id":"fable52","name":"Claude Fable 5.2","provider":"Anthropic","elo":1034.280421933012,"rating":1034,"ciLow":899.4203354530795,"ciHigh":1169.0000591412186,"wins":12,"losses":17,"draws":4,"games":33,"cost":0.12908437827510919,"actionSeconds":9.95,"costDuels":33,"actionSamples":2431,"frontier":false,"anchor":false,"rank":14},{"id":"deepseek","name":"DeepSeek-V4.1-Flash","provider":"DeepSeek","elo":1000.0,"rating":1000,"ciLow":1000.0,"ciHigh":1000.0,"wins":126,"losses":102,"draws":31,"games":259,"cost":0.004411024273253592,"actionSeconds":3.812,"costDuels":241,"actionSamples":35276,"frontier":false,"anchor":true,"rank":15},{"id":"carbon","name":"Gemini 4 Carbon","provider":"Google","elo":986.0295785337338,"rating":986,"ciLow":851.3418291421981,"ciHigh":1119.250118713307,"wins":11,"losses":15,"draws":9,"games":35,"cost":0.04111595685714286,"actionSeconds":10.4465,"costDuels":35,"actionSamples":2568,"frontier":false,"anchor":false,"rank":16},{"id":"sonnet55","name":"Claude Sonnet 5.5","provider":"Anthropic","elo":982.2935532856933,"rating":982,"ciLow":836.575150107627,"ciHigh":1127.3192638758485,"wins":14,"losses":17,"draws":0,"games":31,"cost":0.15404749616566796,"actionSeconds":4.765,"costDuels":31,"actionSamples":3637,"frontier":false,"anchor":false,"rank":17},{"id":"neon","name":"Gemini 4 Neon","provider":"Google","elo":966.8036139259568,"rating":967,"ciLow":800.8607878051971,"ciHigh":1129.8844467643007,"wins":8,"losses":10,"draws":4,"games":22,"cost":0.055817762005135475,"actionSeconds":15.271,"costDuels":22,"actionSamples":1414,"frontier":false,"anchor":false,"rank":18},{"id":"grok47","name":"Grok 4.7","provider":"xAI","elo":958.2454432522409,"rating":958,"ciLow":817.0130718405803,"ciHigh":1098.9874192884658,"wins":18,"losses":20,"draws":2,"games":40,"cost":0.1357066798020652,"actionSeconds":5.297499999999999,"costDuels":40,"actionSamples":5228,"frontier":false,"anchor":false,"rank":19},{"id":"fable5","name":"Claude Fable 5","provider":"Anthropic","elo":908.6009026336635,"rating":909,"ciLow":770.0283202897324,"ciHigh":1046.2518798329559,"wins":19,"losses":22,"draws":2,"games":43,"cost":0.5456441260206506,"actionSeconds":6.318,"costDuels":43,"actionSamples":5161,"frontier":false,"anchor":false,"rank":20},{"id":"inkling","name":"Inkling 2 Small","provider":"Thinking Machines","elo":885.3721139464357,"rating":885,"ciLow":740.94584956742,"ciHigh":1034.323633974899,"wins":14,"losses":9,"draws":13,"games":36,"cost":0.018253092828107543,"actionSeconds":3.5595,"costDuels":36,"actionSamples":5474,"frontier":false,"anchor":false,"rank":21},{"id":"kimi31","name":"Kimi K3.1 Pro","provider":"Moonshot AI","elo":862.7381215596802,"rating":863,"ciLow":742.0575372941195,"ciHigh":981.3529905324327,"wins":23,"losses":22,"draws":11,"games":56,"cost":0.04215607792207792,"actionSeconds":8.313500000000001,"costDuels":56,"actionSamples":4700,"frontier":false,"anchor":false,"rank":22},{"id":"wonder","name":"Muse Wonder","provider":"Meta","elo":861.3666420966206,"rating":861,"ciLow":715.5264432385159,"ciHigh":1004.5456032883952,"wins":10,"losses":19,"draws":7,"games":36,"cost":0.048096224093950035,"actionSeconds":9.3635,"costDuels":36,"actionSamples":2782,"frontier":false,"anchor":false,"rank":23},{"id":"muse","name":"Muse Spark 1.3","provider":"Meta","elo":860.3492849830977,"rating":860,"ciLow":781.3122526491519,"ciHigh":937.8863686377646,"wins":62,"losses":64,"draws":35,"games":161,"cost":0.03844066582883441,"actionSeconds":7.902,"costDuels":142,"actionSamples":14139,"frontier":false,"anchor":false,"rank":24},{"id":"sol6","name":"GPT-6 Sol","provider":"OpenAI","elo":823.9698651841582,"rating":824,"ciLow":737.4147077487723,"ciHigh":908.1955290338249,"wins":36,"losses":66,"draws":26,"games":128,"cost":0.016587303983734928,"actionSeconds":4.936,"costDuels":128,"actionSamples":6850,"frontier":false,"anchor":false,"rank":25},{"id":"qwen_flash","name":"Qwen3.8-Flash","provider":"Alibaba","elo":815.7009381654615,"rating":816,"ciLow":713.6078918797605,"ciHigh":915.8511982531837,"wins":18,"losses":21,"draws":37,"games":76,"cost":0.004885290625441102,"actionSeconds":7.251,"costDuels":76,"actionSamples":8331,"frontier":false,"anchor":false,"rank":26},{"id":"mimo_flash","name":"MiMo-V2.6-Flash","provider":"Xiaomi","elo":790.8873721950908,"rating":791,"ciLow":639.0782367541317,"ciHigh":936.0751811664345,"wins":6,"losses":13,"draws":11,"games":30,"cost":0.013540618070984098,"actionSeconds":6.466,"costDuels":30,"actionSamples":3621,"frontier":false,"anchor":false,"rank":27},{"id":"mistral","name":"Mistral Large 4","provider":"Mistral","elo":790.7673694865846,"rating":791,"ciLow":639.1916412157076,"ciHigh":937.0098023208495,"wins":3,"losses":10,"draws":17,"games":30,"cost":0.05742180218154927,"actionSeconds":13.709,"costDuels":29,"actionSamples":1507,"frontier":false,"anchor":false,"rank":27},{"id":"luna","name":"GPT-5.6 Luna","provider":"OpenAI","elo":779.1323037327511,"rating":779,"ciLow":691.7105788357771,"ciHigh":863.8612006670364,"wins":25,"losses":46,"draws":45,"games":116,"cost":0.002622099026742657,"actionSeconds":5.614,"costDuels":116,"actionSamples":8131,"frontier":true,"anchor":false,"rank":29},{"id":"glm","name":"GLM-5.3-Flash","provider":"Z.ai","elo":760.5565768489226,"rating":761,"ciLow":644.164388272138,"ciHigh":872.8236451383511,"wins":12,"losses":30,"draws":20,"games":62,"cost":0.009686029854830934,"actionSeconds":4.665,"costDuels":44,"actionSamples":6279,"frontier":false,"anchor":false,"rank":30},{"id":"haiku55","name":"Claude Haiku 5.5","provider":"Anthropic","elo":758.6115846997888,"rating":759,"ciLow":635.6442793773122,"ciHigh":876.9596662349585,"wins":6,"losses":22,"draws":24,"games":52,"cost":0.006438936294662695,"actionSeconds":8.162500000000001,"costDuels":52,"actionSamples":4360,"frontier":false,"anchor":false,"rank":31},{"id":"sol","name":"GPT-5.6 Sol","provider":"OpenAI","elo":742.5191928213551,"rating":743,"ciLow":643.8604887876105,"ciHigh":837.8770150352718,"wins":20,"losses":51,"draws":24,"games":95,"cost":0.029671585561204694,"actionSeconds":5.717,"costDuels":77,"actionSamples":5827,"frontier":false,"anchor":false,"rank":32},{"id":"kimi","name":"Kimi K3","provider":"Moonshot AI","elo":728.4540232201496,"rating":728,"ciLow":595.2971554432429,"ciHigh":855.3170851729135,"wins":12,"losses":35,"draws":9,"games":56,"cost":0.0965660446281335,"actionSeconds":5.658,"costDuels":56,"actionSamples":7498,"frontier":false,"anchor":false,"rank":33},{"id":"mimo_pro","name":"MiMo-V2.6-Pro","provider":"Xiaomi","elo":709.6235491835084,"rating":710,"ciLow":560.251292792705,"ciHigh":849.9976229554868,"wins":5,"losses":14,"draws":13,"games":32,"cost":0.01461013152110412,"actionSeconds":7.8315,"costDuels":32,"actionSamples":1918,"frontier":false,"anchor":false,"rank":34},{"id":"luna6","name":"GPT-6 Luna","provider":"OpenAI","elo":705.6421399093499,"rating":706,"ciLow":607.1471422533143,"ciHigh":799.5605759162366,"wins":1,"losses":49,"draws":56,"games":106,"cost":0.001094985328300789,"actionSeconds":4.826,"costDuels":106,"actionSamples":6505,"frontier":true,"anchor":false,"rank":35},{"id":"qwen_max","name":"Qwen3.8-Max","provider":"Alibaba","elo":705.1832927902456,"rating":705,"ciLow":562.548246023088,"ciHigh":838.2329782438039,"wins":3,"losses":22,"draws":16,"games":41,"cost":0.038408891363589374,"actionSeconds":10.205,"costDuels":41,"actionSamples":3638,"frontier":false,"anchor":false,"rank":36},{"id":"mini","name":"Inkling 2 Mini","provider":"Thinking Machines","elo":640.5552328326573,"rating":641,"ciLow":410.7192286077028,"ciHigh":846.2468101392192,"wins":3,"losses":8,"draws":2,"games":13,"cost":0.01949245644230769,"actionSeconds":4.181,"costDuels":13,"actionSamples":2259,"frontier":false,"anchor":false,"rank":37},{"id":"grok","name":"Grok 4.6","provider":"xAI","elo":500.46709214144596,"rating":500,"ciLow":240.76479634086672,"ciHigh":699.9753538688283,"wins":1,"losses":27,"draws":3,"games":31,"cost":0.21322011033369212,"actionSeconds":3.2595,"costDuels":31,"actionSamples":4728,"frontier":false,"anchor":false,"rank":38}],"headToHead":[{"a":"argon","b":"astra","aWins":2,"bWins":4,"draws":0},{"a":"argon","b":"astra62","aWins":1,"bWins":4,"draws":1},{"a":"argon","b":"deepseek","aWins":2,"bWins":0,"draws":1},{"a":"argon","b":"fable","aWins":2,"bWins":0,"draws":1},{"a":"argon","b":"gemini","aWins":4,"bWins":0,"draws":1},{"a":"argon","b":"neon","aWins":1,"bWins":0,"draws":0},{"a":"argon","b":"opus55","aWins":0,"bWins":4,"draws":2},{"a":"argon","b":"sol61","aWins":2,"bWins":3,"draws":1},{"a":"argon","b":"sol62","aWins":0,"bWins":6,"draws":0},{"a":"astra","b":"astra62","aWins":9,"bWins":12,"draws":4},{"a":"astra","b":"deepseek","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"fable","aWins":6,"bWins":0,"draws":0},{"a":"astra","b":"fable5","aWins":6,"bWins":0,"draws":0},{"a":"astra","b":"fable52","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"gemini","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"grok47","aWins":6,"bWins":1,"draws":0},{"a":"astra","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"luna6","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"muse","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"opus55","aWins":9,"bWins":2,"draws":0},{"a":"astra","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"astra","b":"sol61","aWins":9,"bWins":1,"draws":0},{"a":"astra","b":"sol62","aWins":2,"bWins":9,"draws":0},{"a":"astra","b":"terra61","aWins":4,"bWins":2,"draws":3},{"a":"astra","b":"wonder","aWins":2,"bWins":1,"draws":0},{"a":"astra62","b":"deepseek1017","aWins":2,"bWins":0,"draws":0},{"a":"astra62","b":"gemini","aWins":2,"bWins":0,"draws":0},{"a":"astra62","b":"opus55","aWins":5,"bWins":3,"draws":0},{"a":"astra62","b":"sol61","aWins":9,"bWins":8,"draws":1},{"a":"astra62","b":"sol62","aWins":16,"bWins":16,"draws":1},{"a":"astra62","b":"terra61","aWins":9,"bWins":6,"draws":6},{"a":"carbon","b":"deepseek","aWins":5,"bWins":5,"draws":3},{"a":"carbon","b":"luna6","aWins":0,"bWins":0,"draws":3},{"a":"carbon","b":"minimaxm4","aWins":1,"bWins":1,"draws":0},{"a":"carbon","b":"neon","aWins":1,"bWins":2,"draws":2},{"a":"carbon","b":"sol6","aWins":2,"bWins":0,"draws":1},{"a":"carbon","b":"sol61","aWins":1,"bWins":2,"draws":0},{"a":"carbon","b":"terra61","aWins":1,"bWins":5,"draws":0},{"a":"deepseek","b":"deepseek1017","aWins":20,"bWins":24,"draws":6},{"a":"deepseek","b":"ember","aWins":4,"bWins":8,"draws":1},{"a":"deepseek","b":"fable","aWins":0,"bWins":3,"draws":0},{"a":"deepseek","b":"fable5","aWins":2,"bWins":3,"draws":0},{"a":"deepseek","b":"fable52","aWins":6,"bWins":9,"draws":3},{"a":"deepseek","b":"gemini","aWins":1,"bWins":2,"draws":0},{"a":"deepseek","b":"glm","aWins":2,"bWins":1,"draws":0},{"a":"deepseek","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"deepseek","b":"grok47","aWins":4,"bWins":1,"draws":0},{"a":"deepseek","b":"haiku55","aWins":2,"bWins":0,"draws":1},{"a":"deepseek","b":"hydrogen","aWins":4,"bWins":8,"draws":3},{"a":"deepseek","b":"kimi","aWins":2,"bWins":1,"draws":0},{"a":"deepseek","b":"kimi31","aWins":2,"bWins":0,"draws":1},{"a":"deepseek","b":"luna","aWins":12,"bWins":3,"draws":0},{"a":"deepseek","b":"luna6","aWins":7,"bWins":0,"draws":3},{"a":"deepseek","b":"mimo_flash","aWins":5,"bWins":0,"draws":0},{"a":"deepseek","b":"mimo_pro","aWins":5,"bWins":0,"draws":0},{"a":"deepseek","b":"minimaxm4","aWins":4,"bWins":6,"draws":2},{"a":"deepseek","b":"mistral","aWins":2,"bWins":1,"draws":2},{"a":"deepseek","b":"muse","aWins":8,"bWins":4,"draws":1},{"a":"deepseek","b":"opus55","aWins":0,"bWins":5,"draws":0},{"a":"deepseek","b":"qwen_flash","aWins":4,"bWins":2,"draws":2},{"a":"deepseek","b":"qwen_max","aWins":3,"bWins":0,"draws":0},{"a":"deepseek","b":"sol","aWins":3,"bWins":3,"draws":0},{"a":"deepseek","b":"sol6","aWins":10,"bWins":0,"draws":0},{"a":"deepseek","b":"sol61","aWins":2,"bWins":3,"draws":0},{"a":"deepseek","b":"sonnet55","aWins":2,"bWins":5,"draws":0},{"a":"deepseek","b":"terra61","aWins":0,"bWins":0,"draws":1},{"a":"deepseek","b":"wonder","aWins":2,"bWins":0,"draws":1},{"a":"deepseek1017","b":"gemini","aWins":3,"bWins":6,"draws":1},{"a":"deepseek1017","b":"glm","aWins":6,"bWins":1,"draws":3},{"a":"deepseek1017","b":"haiku55","aWins":8,"bWins":0,"draws":2},{"a":"deepseek1017","b":"kimi31","aWins":6,"bWins":0,"draws":0},{"a":"deepseek1017","b":"luna","aWins":7,"bWins":1,"draws":2},{"a":"deepseek1017","b":"luna6","aWins":8,"bWins":0,"draws":2},{"a":"deepseek1017","b":"minimaxm4","aWins":2,"bWins":2,"draws":0},{"a":"deepseek1017","b":"muse","aWins":8,"bWins":1,"draws":1},{"a":"deepseek1017","b":"neon","aWins":3,"bWins":2,"draws":0},{"a":"deepseek1017","b":"sol","aWins":8,"bWins":1,"draws":1},{"a":"deepseek1017","b":"sol6","aWins":7,"bWins":2,"draws":1},{"a":"deepseek1017","b":"sol61","aWins":2,"bWins":6,"draws":2},{"a":"deepseek1017","b":"sol62","aWins":0,"bWins":2,"draws":0},{"a":"ember","b":"luna6","aWins":3,"bWins":0,"draws":0},{"a":"ember","b":"minimaxm4","aWins":2,"bWins":2,"draws":0},{"a":"ember","b":"sol61","aWins":0,"bWins":6,"draws":0},{"a":"ember","b":"terra61","aWins":3,"bWins":6,"draws":0},{"a":"fable","b":"fable5","aWins":6,"bWins":0,"draws":0},{"a":"fable","b":"gemini","aWins":1,"bWins":2,"draws":0},{"a":"fable","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"grok47","aWins":2,"bWins":0,"draws":0},{"a":"fable","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"muse","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"opus55","aWins":0,"bWins":9,"draws":0},{"a":"fable","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"fable","b":"sol61","aWins":1,"bWins":2,"draws":0},{"a":"fable5","b":"gemini","aWins":0,"bWins":3,"draws":0},{"a":"fable5","b":"glm","aWins":0,"bWins":2,"draws":1},{"a":"fable5","b":"grok","aWins":2,"bWins":0,"draws":0},{"a":"fable5","b":"kimi","aWins":6,"bWins":2,"draws":1},{"a":"fable5","b":"muse","aWins":5,"bWins":1,"draws":0},{"a":"fable5","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"fable52","b":"sol6","aWins":2,"bWins":1,"draws":0},{"a":"fable52","b":"sol61","aWins":1,"bWins":5,"draws":0},{"a":"fable52","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"gemini","b":"glm","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"grok","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"grok47","aWins":3,"bWins":1,"draws":1},{"a":"gemini","b":"haiku55","aWins":2,"bWins":0,"draws":1},{"a":"gemini","b":"kimi","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"kimi31","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"mimo_flash","aWins":5,"bWins":0,"draws":0},{"a":"gemini","b":"minimaxm4","aWins":2,"bWins":1,"draws":1},{"a":"gemini","b":"muse","aWins":2,"bWins":1,"draws":0},{"a":"gemini","b":"opus55","aWins":1,"bWins":2,"draws":0},{"a":"gemini","b":"qwen_flash","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"qwen_max","aWins":7,"bWins":0,"draws":1},{"a":"gemini","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"gemini","b":"sol6","aWins":6,"bWins":0,"draws":0},{"a":"gemini","b":"sol61","aWins":3,"bWins":4,"draws":1},{"a":"gemini","b":"sol62","aWins":0,"bWins":1,"draws":1},{"a":"gemini","b":"sonnet55","aWins":5,"bWins":0,"draws":0},{"a":"gemini","b":"wonder","aWins":3,"bWins":0,"draws":0},{"a":"glm","b":"grok","aWins":1,"bWins":0,"draws":2},{"a":"glm","b":"haiku55","aWins":3,"bWins":0,"draws":3},{"a":"glm","b":"kimi","aWins":0,"bWins":3,"draws":0},{"a":"glm","b":"luna","aWins":1,"bWins":1,"draws":3},{"a":"glm","b":"mistral","aWins":1,"bWins":0,"draws":4},{"a":"glm","b":"muse","aWins":0,"bWins":3,"draws":0},{"a":"glm","b":"qwen_flash","aWins":0,"bWins":1,"draws":2},{"a":"glm","b":"qwen_max","aWins":1,"bWins":0,"draws":2},{"a":"glm","b":"sol","aWins":1,"bWins":2,"draws":0},{"a":"glm","b":"wonder","aWins":0,"bWins":3,"draws":0},{"a":"grok","b":"grok47","aWins":0,"bWins":5,"draws":0},{"a":"grok","b":"kimi","aWins":0,"bWins":3,"draws":0},{"a":"grok","b":"muse","aWins":0,"bWins":2,"draws":1},{"a":"grok","b":"sol","aWins":1,"bWins":2,"draws":0},{"a":"grok47","b":"luna","aWins":4,"bWins":0,"draws":1},{"a":"grok47","b":"muse","aWins":3,"bWins":2,"draws":0},{"a":"grok47","b":"sonnet55","aWins":1,"bWins":2,"draws":0},{"a":"grok47","b":"wonder","aWins":2,"bWins":1,"draws":0},{"a":"haiku55","b":"luna","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"luna6","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"mimo_pro","aWins":1,"bWins":1,"draws":1},{"a":"haiku55","b":"muse","aWins":0,"bWins":0,"draws":3},{"a":"haiku55","b":"qwen_max","aWins":1,"bWins":0,"draws":2},{"a":"haiku55","b":"sol","aWins":2,"bWins":1,"draws":3},{"a":"haiku55","b":"sol6","aWins":1,"bWins":1,"draws":1},{"a":"haiku55","b":"sol61","aWins":0,"bWins":2,"draws":1},{"a":"haiku55","b":"sonnet55","aWins":1,"bWins":2,"draws":0},{"a":"hydrogen","b":"luna6","aWins":3,"bWins":0,"draws":3},{"a":"hydrogen","b":"minimaxm4","aWins":4,"bWins":0,"draws":0},{"a":"hydrogen","b":"neon","aWins":1,"bWins":1,"draws":2},{"a":"hydrogen","b":"sol6","aWins":1,"bWins":0,"draws":0},{"a":"hydrogen","b":"sol61","aWins":0,"bWins":2,"draws":1},{"a":"hydrogen","b":"terra61","aWins":0,"bWins":3,"draws":0},{"a":"inkling","b":"luna6","aWins":4,"bWins":0,"draws":8},{"a":"inkling","b":"mini","aWins":2,"bWins":0,"draws":0},{"a":"inkling","b":"sol6","aWins":8,"bWins":4,"draws":4},{"a":"inkling","b":"sol61","aWins":0,"bWins":3,"draws":0},{"a":"inkling","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"kimi","b":"kimi31","aWins":2,"bWins":13,"draws":5},{"a":"kimi","b":"muse","aWins":0,"bWins":3,"draws":0},{"a":"kimi","b":"sol","aWins":0,"bWins":0,"draws":3},{"a":"kimi","b":"wonder","aWins":1,"bWins":2,"draws":0},{"a":"kimi31","b":"luna","aWins":2,"bWins":0,"draws":1},{"a":"kimi31","b":"muse","aWins":4,"bWins":3,"draws":2},{"a":"kimi31","b":"sol","aWins":2,"bWins":0,"draws":1},{"a":"kimi31","b":"sol6","aWins":2,"bWins":3,"draws":1},{"a":"kimi31","b":"sol61","aWins":0,"bWins":3,"draws":0},{"a":"luna","b":"luna6","aWins":7,"bWins":0,"draws":13},{"a":"luna","b":"mimo_flash","aWins":0,"bWins":2,"draws":3},{"a":"luna","b":"mimo_pro","aWins":2,"bWins":1,"draws":2},{"a":"luna","b":"muse","aWins":3,"bWins":7,"draws":5},{"a":"luna","b":"opus55","aWins":0,"bWins":3,"draws":0},{"a":"luna","b":"qwen_flash","aWins":2,"bWins":1,"draws":2},{"a":"luna","b":"sol","aWins":3,"bWins":3,"draws":4},{"a":"luna","b":"sol6","aWins":2,"bWins":2,"draws":6},{"a":"luna","b":"sonnet55","aWins":1,"bWins":1,"draws":0},{"a":"luna6","b":"mini","aWins":0,"bWins":3,"draws":0},{"a":"luna6","b":"mistral","aWins":0,"bWins":1,"draws":4},{"a":"luna6","b":"muse","aWins":0,"bWins":4,"draws":6},{"a":"luna6","b":"qwen_flash","aWins":0,"bWins":2,"draws":3},{"a":"luna6","b":"sol","aWins":1,"bWins":2,"draws":7},{"a":"luna6","b":"terra61","aWins":0,"bWins":2,"draws":1},{"a":"mimo_flash","b":"mimo_pro","aWins":1,"bWins":0,"draws":4},{"a":"mimo_flash","b":"muse","aWins":2,"bWins":2,"draws":1},{"a":"mimo_flash","b":"qwen_flash","aWins":1,"bWins":1,"draws":3},{"a":"mimo_pro","b":"mini","aWins":3,"bWins":0,"draws":1},{"a":"mimo_pro","b":"muse","aWins":0,"bWins":4,"draws":1},{"a":"mimo_pro","b":"qwen_flash","aWins":0,"bWins":1,"draws":4},{"a":"mini","b":"muse","aWins":0,"bWins":2,"draws":0},{"a":"mini","b":"qwen_flash","aWins":0,"bWins":1,"draws":1},{"a":"minimaxm4","b":"qwen_flash","aWins":3,"bWins":0,"draws":1},{"a":"minimaxm4","b":"sol6","aWins":2,"bWins":0,"draws":0},{"a":"minimaxm4","b":"sol61","aWins":0,"bWins":2,"draws":0},{"a":"minimaxm4","b":"terra61","aWins":1,"bWins":1,"draws":0},{"a":"mistral","b":"muse","aWins":1,"bWins":2,"draws":2},{"a":"mistral","b":"qwen_flash","aWins":0,"bWins":1,"draws":4},{"a":"mistral","b":"sol61","aWins":0,"bWins":4,"draws":1},{"a":"muse","b":"opus55","aWins":0,"bWins":3,"draws":0},{"a":"muse","b":"qwen_flash","aWins":3,"bWins":1,"draws":4},{"a":"muse","b":"qwen_max","aWins":5,"bWins":2,"draws":1},{"a":"muse","b":"sol","aWins":4,"bWins":2,"draws":0},{"a":"muse","b":"sol6","aWins":5,"bWins":6,"draws":3},{"a":"muse","b":"sol61","aWins":0,"bWins":5,"draws":0},{"a":"muse","b":"sonnet55","aWins":2,"bWins":3,"draws":0},{"a":"muse","b":"wonder","aWins":2,"bWins":0,"draws":4},{"a":"neon","b":"sol6","aWins":3,"bWins":3,"draws":0},{"a":"neon","b":"terra61","aWins":0,"bWins":1,"draws":0},{"a":"opus55","b":"qwen_flash","aWins":3,"bWins":0,"draws":0},{"a":"opus55","b":"sol61","aWins":8,"bWins":5,"draws":0},{"a":"opus55","b":"sol62","aWins":1,"bWins":7,"draws":0},{"a":"opus55","b":"sonnet55","aWins":2,"bWins":1,"draws":0},{"a":"opus55","b":"wonder","aWins":3,"bWins":0,"draws":0},{"a":"qwen_flash","b":"qwen_max","aWins":1,"bWins":1,"draws":8},{"a":"qwen_flash","b":"sol","aWins":3,"bWins":0,"draws":0},{"a":"qwen_flash","b":"sol6","aWins":3,"bWins":1,"draws":3},{"a":"qwen_max","b":"sol6","aWins":0,"bWins":4,"draws":2},{"a":"sol","b":"sol6","aWins":3,"bWins":5,"draws":4},{"a":"sol","b":"sol61","aWins":0,"bWins":5,"draws":0},{"a":"sol","b":"wonder","aWins":1,"bWins":1,"draws":1},{"a":"sol6","b":"sol61","aWins":3,"bWins":7,"draws":0},{"a":"sol6","b":"wonder","aWins":1,"bWins":2,"draws":0},{"a":"sol61","b":"sol62","aWins":9,"bWins":27,"draws":1},{"a":"sol61","b":"sonnet55","aWins":3,"bWins":0,"draws":0},{"a":"sol61","b":"terra61","aWins":15,"bWins":14,"draws":3},{"a":"sol61","b":"wonder","aWins":2,"bWins":0,"draws":1},{"a":"sol62","b":"terra61","aWins":11,"bWins":8,"draws":4}]}</script>
   </body>
 </html>
